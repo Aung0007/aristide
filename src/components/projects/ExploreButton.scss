@@ -1,0 +1,54 @@
+.e {
+  position: absolute;
+  bottom: 49px;
+  left: 50%;
+  z-index: 6;
+  text-align: center;
+  transform: translateX(-50%);
+  color: inherit;
+  cursor: pointer;
+  pointer-events: all;
+}
+
+.mode-out .e {
+  display: none;
+}
+
+.e-t,
+.e-l,
+.e-s {
+  overflow: hidden;
+}
+
+.e-t > div,
+.e-l div,
+.e-s > div {
+  transform: translate3d(0, -101%, 0);
+  will-change: transform;
+}
+
+.e-l {
+  position: relative;
+  width: 3px;
+  height: 34px;
+  margin: 9px auto 0;
+
+  div {
+    position: absolute;
+    left: 0;
+    width: 1px;
+    height: 100%;
+    border-right-width: 1px;
+    border-right-style: solid;
+  }
+}
+
+.e-s {
+  width: 14px;
+  height: 14px;
+  margin: 13px auto 0;
+}
+
+.e-s svg {
+  display: block;
+}

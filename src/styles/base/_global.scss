@@ -1,0 +1,50 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+body {
+  overflow: hidden;
+  background: $color-bg;
+  color: $color-text;
+  font-family: $font-body;
+  font-feature-settings: 'liga' off;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.app-shell {
+  @include full-viewport;
+
+  overflow: hidden;
+  user-select: none;
+  background: $color-bg;
+  color: $color-text;
+  transition: background-color 500ms $ease-ui;
+}
+
+.app-shell img {
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.mode-in {
+  background: var(--active-bg, $color-bg);
+}
+
+.mode-in {
+  color: var(--active-text, $color-text);
+}
+
+.mode-a {
+  color: $color-text;
+}
+
+.webgl-stage-fallback {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}

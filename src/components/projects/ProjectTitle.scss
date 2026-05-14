@@ -1,0 +1,82 @@
+@use '../../styles/abstracts/variables' as *;
+
+.t {
+  position: absolute;
+  left: 38px;
+  width: calc(100vw - 76px);
+  font-family: $font-display;
+  letter-spacing: -.024em;
+  pointer-events: none;
+
+  > div {
+    position: absolute;
+    top: 0;
+    left: var(--letter-x);
+    overflow: hidden;
+  }
+}
+
+.t div div {
+  transform: translate3d(-101%, 0, 0);
+  padding-right: 2.4vw;
+  will-change: transform;
+}
+
+@media (min-aspect-ratio: 1660 / 1200) {
+  .t {
+    height: 28.125vh;
+    line-height: 28.125vh;
+    font-size: 37.5vh;
+  }
+
+  .tt {
+    top: calc(50% - 33.125vh);
+  }
+
+  .tb {
+    top: calc(50% - 5vh);
+  }
+
+  .t > div {
+    margin-left: -3.33333vh;
+  }
+
+  .t div div {
+    padding-left: 3.33333vh;
+    padding-right: 3.33333vh;
+  }
+}
+
+@media (max-aspect-ratio: 1660 / 1200) {
+  .t {
+    height: 19.87952vw;
+    line-height: 19.87952vw;
+    font-size: 26.50602vw;
+  }
+
+  .tt {
+    top: calc(50% - 23.49398vw);
+  }
+
+  .tb {
+    top: calc(50% - 3.61446vw);
+  }
+
+  .t > div {
+    margin-left: -2.40964vw;
+  }
+
+  .t div div {
+    padding-left: 2.40964vw;
+    padding-right: 2.40964vw;
+  }
+}
+
+@media (max-width: 700px) {
+  .t {
+    left: 24px;
+    width: calc(100vw - 48px);
+    font-size: 27vw;
+    line-height: 20vw;
+  }
+}

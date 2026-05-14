@@ -1,0 +1,235 @@
+@use '../../styles/abstracts/variables' as *;
+
+#a {
+  position: absolute;
+  z-index: 14;
+  inset: 0;
+  display: none;
+  width: 100%;
+  height: 100%;
+  color: $color-text;
+  pointer-events: none;
+}
+
+.mode-a #a {
+  display: block;
+}
+
+#a-left {
+  position: absolute;
+  top: 49px;
+  left: 50px;
+  width: 100%;
+}
+
+#a-nif-w {
+  margin-left: 1px;
+  font-family: $font-display;
+}
+
+.a-nif {
+  &::after {
+    display: block;
+    clear: both;
+    content: '';
+  }
+
+  > span {
+    float: left;
+    overflow: hidden;
+  }
+
+  span span {
+    transform: translate3d(-101%, 0, 0);
+    will-change: transform;
+  }
+}
+
+#a-p {
+  padding-top: 7.5vh;
+  font-size: 11px;
+  line-height: 10px;
+
+  span {
+    display: block;
+  }
+
+  > span {
+    overflow: hidden;
+  }
+
+  span span {
+    transform: translate3d(0, 110%, 0);
+    will-change: transform;
+  }
+}
+
+#a-social {
+  position: absolute;
+  bottom: calc(6.66667vh + 50px);
+  left: 50px;
+  font-size: 12px;
+  line-height: 14px;
+
+  div {
+    overflow: hidden;
+  }
+
+  a {
+    display: table;
+    transform: translate3d(0, 110%, 0);
+    pointer-events: all;
+    will-change: transform;
+  }
+}
+
+#a-list {
+  position: absolute;
+  right: 0;
+  bottom: calc(10.83333vh + 50px);
+  font-size: 11px;
+  line-height: 11px;
+
+  > li {
+    float: left;
+    width: 260px;
+  }
+}
+
+.a-li {
+  position: relative;
+  height: 385px;
+
+  li {
+    position: absolute;
+    left: 0;
+    overflow: hidden;
+    padding-left: 12px;
+  }
+
+  li > div {
+    transform: translate3d(0, 110%, 0);
+    will-change: transform;
+  }
+
+  li:first-child {
+    position: relative;
+    top: 0;
+  }
+
+  span:first-child {
+    position: absolute;
+    top: 0;
+    left: -17px;
+    width: 24px;
+    text-align: right;
+  }
+
+  span:last-child {
+    padding-left: 24px;
+  }
+}
+
+#a-design {
+  position: absolute;
+  right: 0;
+  bottom: 48px;
+  width: 1028px;
+  overflow: hidden;
+  font-size: 10px;
+  line-height: 10px;
+
+  a {
+    display: table;
+    transform: translate3d(0, 101%, 0);
+    pointer-events: all;
+    will-change: transform;
+  }
+}
+
+#a-rights {
+  position: absolute;
+  right: 50px;
+  bottom: 48px;
+  text-align: right;
+  font-size: 10px;
+  line-height: 10px;
+
+  > div {
+    overflow: hidden;
+  }
+
+  div div {
+    transform: translate3d(0, 101%, 0);
+    will-change: transform;
+  }
+}
+
+@media (min-height: 850px) {
+  #a-nif-w {
+    font-size: calc(17.5vh + 100px);
+    line-height: calc(13.0725vh + 74.7px);
+  }
+}
+
+@media (min-height: 750px) and (max-height: 850px) {
+  #a-nif-w {
+    font-size: calc(15vh + 100px);
+    line-height: calc(11.205vh + 74.7px);
+  }
+}
+
+@media (max-height: 750px) {
+  #a-nif-w {
+    font-size: calc(13.33333vh + 100px);
+    line-height: calc(9.96vh + 74.7px);
+  }
+}
+
+@media (max-height: 700px) {
+  #a-p {
+    display: none;
+  }
+}
+
+@media (max-width: 1550px) {
+  #a-list > li:last-child {
+    display: none;
+  }
+}
+
+@media (max-width: 1250px) {
+  #a-list > li:nth-child(3),
+  #a-design {
+    display: none;
+  }
+}
+
+@media (max-width: 1050px) {
+  #a-list > li {
+    display: none;
+  }
+}
+
+@media (max-width: 700px) {
+  #a-left {
+    top: 90px;
+    left: 24px;
+    width: calc(100% - 48px);
+  }
+
+  #a-nif-w {
+    font-size: 30vw;
+    line-height: 22vw;
+  }
+
+  #a-social {
+    bottom: 86px;
+    left: 24px;
+  }
+
+  #a-rights {
+    right: 24px;
+    bottom: 30px;
+  }
+}

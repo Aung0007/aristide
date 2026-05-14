@@ -1,0 +1,165 @@
+@use '../../styles/abstracts/variables' as *;
+
+#nav {
+  position: absolute;
+  z-index: $z-nav;
+  inset: 0;
+  color: inherit;
+  pointer-events: none;
+}
+
+#n0 {
+  position: absolute;
+  top: 35px;
+  left: 38px;
+  font-family: $font-display;
+  font-size: 50px;
+  line-height: 44px;
+  letter-spacing: -.02em;
+  pointer-events: all;
+
+  > span {
+    float: left;
+    overflow: hidden;
+  }
+
+  span span {
+    display: block;
+    transform: translate3d(-110%, 0, 0);
+    will-change: color, transform;
+  }
+}
+
+.n1 {
+  position: absolute;
+  top: 40px;
+  right: 50px;
+  overflow: hidden;
+
+  a {
+    pointer-events: all;
+  }
+}
+
+.n1-close {
+  display: none;
+}
+
+.mode-a {
+  .n1:not(.n1-close),
+  #n0,
+  #n3 {
+    display: none;
+  }
+
+  .n1-close {
+    display: block;
+  }
+}
+
+.line-w {
+  position: relative;
+  font-size: 12px;
+  line-height: 34px;
+  letter-spacing: -.02em;
+}
+
+.line {
+  position: absolute;
+  left: 0;
+  bottom: 8px;
+  width: 100%;
+  height: 2px;
+  pointer-events: none;
+
+  span {
+    position: absolute;
+    inset: 0;
+    background: currentColor;
+  }
+}
+
+#n2 {
+  position: absolute;
+  bottom: 48px;
+  left: 50px;
+  overflow: hidden;
+  font-size: 10px;
+  line-height: 10px;
+  pointer-events: all;
+
+  > span {
+    display: block;
+    overflow: hidden;
+  }
+}
+
+.n2 {
+  display: table;
+  transform: translate3d(0, 101%, 0);
+  will-change: color, transform;
+}
+
+#n3 {
+  position: absolute;
+  right: 50px;
+  bottom: 47px;
+  text-align: right;
+  font-size: 12px;
+  line-height: 14px;
+
+  > div {
+    overflow: hidden;
+    padding-left: 20px;
+  }
+}
+
+.n3 {
+  display: inline-block;
+  transform: translate3d(0, 101%, 0);
+  pointer-events: all;
+  will-change: color, transform;
+}
+
+#n1-0,
+#n1-1 {
+  transform: translate3d(0, 101%, 0);
+  will-change: transform;
+}
+
+.mode-in {
+  #n0 span span,
+  #n1-0,
+  #n2 .n2,
+  #n3 .n3 {
+    color: var(--active-text);
+  }
+
+  .line span {
+    background: var(--active-text);
+  }
+}
+
+@media (max-width: 700px) {
+  #n0 {
+    top: 24px;
+    left: 24px;
+    font-size: 42px;
+    line-height: 38px;
+  }
+
+  .n1 {
+    top: 27px;
+    right: 24px;
+  }
+
+  #n2 {
+    bottom: 30px;
+    left: 24px;
+  }
+
+  #n3 {
+    right: 24px;
+    bottom: 28px;
+  }
+}

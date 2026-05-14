@@ -1,0 +1,31 @@
+@use '../../styles/abstracts/variables' as *;
+
+#load {
+  position: absolute;
+  z-index: $z-loader;
+  top: 35px;
+  left: 38px;
+  color: $color-text;
+  font-family: $font-display;
+  font-size: 50px;
+  line-height: 44px;
+  letter-spacing: -.01em;
+  opacity: 1;
+  pointer-events: none;
+
+  > span {
+    float: left;
+    overflow: hidden;
+
+    &:not(:first-child) {
+      margin-left: -10px;
+    }
+  }
+
+  span span {
+    display: block;
+    padding-right: 10px;
+    transform: translate3d(-110%, 0, 0);
+    will-change: transform;
+  }
+}
